@@ -1,11 +1,11 @@
 # NAME: direct
 # AUTHOR: edward
 # REPO: https://github.com/hostzs/crossing
-# UPDATED: 2026-11-19 06:43:19 CST
-# SOURCE-SHA256: d95bff9c7fd3f91c47b53adf604942666fe7ecef7b1bc2c567929e980af8d846
-# COUNT: 110202
+# UPDATED: 2026-11-22 05:14:24 CST
+# SOURCE-SHA256: 1e4d1627db0693618d716b1078bdd51b8c9233e864c847bf0319132167f7be77
+# COUNT: 110205
 # REMOTE-SOURCE: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt
-# REMOTE-SHA256: dfd64ace84a824ff520d8c442979213ccc794b00eb353c523627c437264c9997
+# REMOTE-SHA256: 90575b69cf5f8acd8aa70ddeb9752fbbc170c81d525a920b023a7049e94967b6
 #
 +.0.zone
 +.00.net
@@ -30841,6 +30841,7 @@
 +.echo-isoftstone.com
 +.echo188.com
 +.echoing.tech
++.echooai.com
 +.echoteen.com
 +.echovelle.com
 +.echu-cable.com
@@ -33094,6 +33095,7 @@
 +.fayufaguo.com
 +.fazhi12368.com
 +.fazhijx.com
++.fazhipro.com
 +.fazz.fun
 +.fb32dc52302e6b9b.com
 +.fb46cd5483f029aa.com
@@ -76976,6 +76978,7 @@
 +.saaas.com
 +.saagasports.com
 +.saasddos.com
++.saasfz.com
 +.saaslb.com
 +.saasops.tech
 +.saasruanjian.com
