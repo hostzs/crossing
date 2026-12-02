@@ -1,11 +1,11 @@
 # NAME: direct
 # AUTHOR: edward
 # REPO: https://github.com/hostzs/crossing
-# UPDATED: 2026-11-22 05:14:24 CST
-# SOURCE-SHA256: 1e4d1627db0693618d716b1078bdd51b8c9233e864c847bf0319132167f7be77
-# COUNT: 110205
+# UPDATED: 2026-12-02 21:18:30 CST
+# SOURCE-SHA256: 85283b35225ce313859d412a4492df521dce94713c8175e77bbac24d609ba6a6
+# COUNT: 110211
 # REMOTE-SOURCE: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt
-# REMOTE-SHA256: 90575b69cf5f8acd8aa70ddeb9752fbbc170c81d525a920b023a7049e94967b6
+# REMOTE-SHA256: 74bb332aadf21c7c1a8822900b94be5759fe76971a0089c5903c4c2c620a3a7d
 #
 +.0.zone
 +.00.net
@@ -1506,8 +1506,6 @@
 +.123hala.com
 +.123hao.com
 +.123huaiyun.com
-+.123juzi.com
-+.123juzi.net
 +.123kanfang.com
 +.123langlang.com
 +.123lm.com
@@ -8549,6 +8547,7 @@
 +.95xiu.com
 +.95ye.com
 +.95yijing.com
++.95ykf.com
 +.960123.com
 +.960638.com
 +.96090090.com
@@ -19858,6 +19857,7 @@
 +.chatopera.com
 +.chatppt.com
 +.chatqp.net
++.chatterflycdn.com
 +.chatvgx.com
 +.chatyygpt.com
 +.chawo.com
@@ -20885,6 +20885,7 @@
 +.chinahosesupply.com
 +.chinahotelgz.com
 +.chinahpa.org
++.chinahpsy.com
 +.chinahqjjw.com
 +.chinahr.com
 +.chinahrt.com
@@ -63826,6 +63827,7 @@
 +.meiyujt.net
 +.meiyuko.com
 +.meiyuwang.com
++.meizgd.com
 +.meizhan.com
 +.meizhandian.com
 +.meizhanggui.cc
@@ -73334,7 +73336,9 @@
 +.qifeng-safety.com
 +.qifeng.com
 +.qifenxiao.com
++.qifu.com
 +.qifu.me
++.qifu.tech
 +.qifuip.com
 +.qigonggate.com
 +.qigongworld.net
@@ -83547,6 +83551,7 @@
 +.styles-sys.com
 +.stzc.com
 +.stztz.com
++.stzy.com
 +.stzzx.com
 +.su-jiao.com
 +.su-long.com
@@ -91406,6 +91411,7 @@
 +.viczz.com
 +.vid12060hl.com
 +.viday.org
++.vidda.tv
 +.videaba.com
 +.videasoft.com
 +.video-study.com
