@@ -1,11 +1,11 @@
 # NAME: direct
 # AUTHOR: edward
 # REPO: https://github.com/hostzs/crossing
-# UPDATED: 2026-12-02 21:18:30 CST
-# SOURCE-SHA256: 85283b35225ce313859d412a4492df521dce94713c8175e77bbac24d609ba6a6
-# COUNT: 110211
+# UPDATED: 2026-12-04 01:33:49 CST
+# SOURCE-SHA256: b29aa7c69e2f5af7f06b9fd73c06410171c015a249eccea6bb79335215d3462d
+# COUNT: 110215
 # REMOTE-SOURCE: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt
-# REMOTE-SHA256: 74bb332aadf21c7c1a8822900b94be5759fe76971a0089c5903c4c2c620a3a7d
+# REMOTE-SHA256: d02f2c6690cc96f4603c8c8d53adef51a4f4f6ffcec9ff5febb88574a687f59c
 #
 +.0.zone
 +.00.net
@@ -36310,6 +36310,7 @@
 +.gdolai.com
 +.gdou.com
 +.gdpace.com
++.gdpass.com
 +.gdpcdz.com
 +.gdpdd.com
 +.gdpengquan.com
@@ -41353,6 +41354,7 @@
 +.gzmpc.com
 +.gzmri.com
 +.gzmstech.com
++.gzmtr.cc
 +.gzmtr.com
 +.gzmtrticket.com
 +.gzmylike.com
@@ -79783,6 +79785,7 @@
 +.shenzhenjgw.com
 +.shenzhenlianhua.com
 +.shenzhenmakerfaire.com
++.shenzhenmc.com
 +.shenzhenshouxin.com
 +.shenzhenshuixie.com
 +.shenzhentong.com
@@ -103725,6 +103728,7 @@
 +.yoyokko.com
 +.yoyoogo.com
 +.yoyosc.com
++.yoyoticket.com
 +.yoyotown.com
 +.yoyou.com
 +.yoytang.com
