@@ -19,6 +19,7 @@ payload:
   - DOMAIN,vod-thumb-ww-live.akamaized.net
   - DOMAIN,vs-cmaf-push-uk-live.akamaized.net
   - DOMAIN,vod-thumb-uk.live.cf.md.bbci.co.uk
+  - DOMAIN,media.bbc-reporting-api.app
   - DOMAIN-SUFFIX,api.bbc.co.uk
   - DOMAIN-SUFFIX,bbc
   - DOMAIN-SUFFIX,bbc.co
