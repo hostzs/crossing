@@ -1,11 +1,11 @@
 # NAME: direct
 # AUTHOR: edward
 # REPO: https://github.com/hostzs/crossing
-# UPDATED: 2026-12-30 05:56:42 CST
-# SOURCE-SHA256: 4b4027007a96c34f84db16039c2791936a5ec8bcb1fd1d5ad7a2fe22f9382ec2
-# COUNT: 108552
+# UPDATED: 2026-12-31 05:42:10 CST
+# SOURCE-SHA256: a60868d8e848243a8e9110bca5f2c1da76c631288a630d6dc52c60418177ccb2
+# COUNT: 108567
 # REMOTE-SOURCE: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt
-# REMOTE-SHA256: c314679e3de7af31f5468c5cdcda60fa83376cfacf135845a130e941ce819c29
+# REMOTE-SHA256: af3df08e95bc1cd4142632e31ae463a696646c2fe96705e3aacda662bdb1a3ad
 #
 +.0.zone
 +.00.net
@@ -10616,6 +10616,10 @@
 +.allrace.com
 +.allred.vip
 +.allsafeip.com
++.allsaints.group
++.allsaints.site
++.allsaints.tv
++.allsaintsm.com
 +.allsaintsmusic.com
 +.allschool.com
 +.allschoolcdn.com
@@ -11868,6 +11872,9 @@
 +.aso114.com
 +.aso120.com
 +.asoasm.com
++.asofme.com
++.asofone.com
++.asofone.xyz
 +.asosde.com
 +.asosoaiid.com
 +.asp168.com
@@ -12747,6 +12754,7 @@
 +.baiduxiaodai.com
 +.baiduxiaoshuo.com
 +.baiduyangguang.org
++.baiduyijian.com
 +.baiduyun.com
 +.baiduyun.wiki
 +.baiduyuncdn.com
@@ -18123,6 +18131,7 @@
 +.cddscj.com
 +.cddsgk.com
 +.cddwlkj.com
++.cddyjy.com
 +.cdeaa.com
 +.cdedu.com
 +.cdeledu.com
@@ -18857,6 +18866,7 @@
 +.cgris.net
 +.cgrpark.com
 +.cgrzzl.com
++.cgsan.com
 +.cgsec.com
 +.cgsfusion.com
 +.cgsoft.net
@@ -25294,6 +25304,7 @@
 +.cys.world
 +.cysq.com
 +.cystool.com
++.cysuo.com
 +.cyswkj.com
 +.cyswxa.com
 +.cysy-cn.com
@@ -28468,6 +28479,7 @@
 +.doubanio.com
 +.doubao-dev.com
 +.doubao.com
++.doubao.link
 +.doubaoapps.com
 +.doubaocdn.com
 +.doubaozhidao.com
@@ -55273,6 +55285,7 @@
 +.kdclub.net
 +.kdcnu.com
 +.kdf.ink
++.kdgalaxy.com
 +.kdgcsoft.com
 +.kdhaf.com
 +.kdhj-edu.net
@@ -71855,6 +71868,7 @@
 +.qianwanku.com
 +.qianwen.com
 +.qianwenai.com
++.qianwenaiapi.com
 +.qianxiangbank.com
 +.qianxibj.net
 +.qianximiye.com
@@ -85273,6 +85287,7 @@
 +.tencentcloudipv6.com
 +.tencentcloudlab.com
 +.tencentcloudlive.com
++.tencentcloudmaas.com
 +.tencentcloudmarket.com
 +.tencentcloudmq.com
 +.tencentcloudns.com
